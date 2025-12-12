@@ -150,6 +150,10 @@ main {
     .tag2 a{
         font-size: 1rem;
     }
+    .hide {
+    margin-top: 40px;
+    height : 80vh;
+    }
 }
 #home {
     display: grid;
@@ -675,3 +679,4 @@ form {
     top: 100px;
     right: 10px;
 }
+
